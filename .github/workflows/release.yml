@@ -1,0 +1,17 @@
+name: Release
+# The "incoming" branch carries one finished app: circles.apk, VERSION and NOTES.md.
+on:
+  push:
+    branches: [incoming]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          V="v$(cat VERSION)"
+          gh release create "$V" circles.apk --repo "$GITHUB_REPOSITORY" --target main --title "Circles $(cat VERSION)" --notes-file NOTES.md --latest
+        env:
+          GH_TOKEN: ${{ github.token }}

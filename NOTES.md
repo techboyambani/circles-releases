@@ -1,0 +1,5 @@
+- Swipe a contact to act without opening it: right to call, left for Message, WhatsApp and More.
+- Choose your own swipe actions, up to three each way, in Settings, Swipe actions.
+- Edit a circle: open it and tap the pen to change its name, colour and the words of its three steps. Everything already filled in stays.
+- Give a circle its own details, such as Employee number or Flat number, and fill them in for each person.
+- Choose one detail per circle to see on the call screen when they ring.
